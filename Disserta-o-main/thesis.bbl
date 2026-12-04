@@ -1,0 +1,185 @@
+\providecommand{\abntreprintinfo}[1]{%
+ \citeonline{#1}}
+\setlength{\labelsep}{0pt}\begin{thebibliography}{}
+\providecommand{\abntrefinfo}[3]{}
+\providecommand{\abntbstabout}[1]{}
+\abntbstabout{v<VERSION> }
+
+\bibitem[Alahmadi and Drew 2018]{alahmadi2018image}
+\abntrefinfo{Alahmadi and Drew}{ALAHMADI; DREW}{2018}
+{ALAHMADI, T.; DREW, S. Evaluation of image accessibility for visually impaired users.
+\emph{Journal of Accessibility and Design for All}, v.~8, n.~2, p. 125--160, 2018.
+Available: \url{https://doi.org/10.17411/jacces.v8i2.167}.}
+
+\bibitem[Alharbi \textit{et al.} 2024]{alharbi2024misfitting}
+\abntrefinfo{Alharbi \textit{et al.}}{ALHARBI \textit{et al.}}{2024}
+{ALHARBI, R. \textit{et al.} Misfitting with ai: How blind people verify and contest ai errors. In:  \emph{Proceedings of the 26th International ACM SIGACCESS Conference on Computers and Accessibility}. [S.l.]: Association for Computing Machinery, 2024. p. 1--17.}
+
+\bibitem[Benjamin 2019]{benjamin2019race}
+\abntrefinfo{Benjamin}{BENJAMIN}{2019}
+{BENJAMIN, R. \emph{Race after Technology: Abolitionist Tools for the New Jim Code}. Oxford, England: Polity Press, 2019.}
+
+\bibitem[Braun and Clarke 2006]{braun2006thematic}
+\abntrefinfo{Braun and Clarke}{BRAUN; CLARKE}{2006}
+{BRAUN, V.; CLARKE, V. Using thematic analysis in psychology.
+\emph{Qualitative Research in Psychology}, v.~3, n.~2, p. 77--101, 2006.
+Available: \url{https://doi.org/10.1191/1478088706qp063oa}.}
+
+\bibitem[D'Ignazio and Klein 2020]{dignazio2020data}
+\abntrefinfo{D'Ignazio and Klein}{D'IGNAZIO; KLEIN}{2020}
+{D'IGNAZIO, C.; KLEIN, L.~F. \emph{Data Feminism}. Cambridge, MA: The MIT Press, 2020.}
+
+\bibitem[Engelland 2020]{engelland2020phenomenology}
+\abntrefinfo{Engelland}{ENGELLAND}{2020}
+{ENGELLAND, C. \emph{Phenomenology}. Cambridge, Massachusetts and London, England: The MIT Press, 2020.  (The MIT Press Essential Knowledge Series).
+ISBN 9780262539319.}
+
+\bibitem[Fagerland, Lydersen and Laake 2013]{fagerland2013mcnemar}
+\abntrefinfo{Fagerland, Lydersen and Laake}{FAGERLAND; LYDERSEN; LAAKE}{2013}
+{FAGERLAND, M.~W.; LYDERSEN, S.; LAAKE, P. The mcnemar test for binary matched-pairs data: Mid-p and asymptotic are better than exact conditional.
+\emph{BMC Medical Research Methodology}, v.~13, p.~91, 2013.
+Available: \url{https://doi.org/10.1186/1471-2288-13-91}.}
+
+\bibitem[Gurari \textit{et al.} 2020]{gurari2020captioning}
+\abntrefinfo{Gurari \textit{et al.}}{GURARI \textit{et al.}}{2020}
+{GURARI, D. \textit{et al.} Captioning images taken by people who are blind. In:  \emph{Proceedings of the European Conference on Computer Vision (ECCV)}. [s.n.], 2020. Available: \url{https://doi.org/10.1007/978-3-030-58520-4_25}.}
+
+\bibitem[Hanley \textit{et al.} 2021]{hanley2021}
+\abntrefinfo{Hanley \textit{et al.}}{HANLEY \textit{et al.}}{2021}
+{HANLEY, M. \textit{et al.} Computer vision and conflicting values: Describing people with automated alt text. In:  \emph{Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society}. New York, NY, USA: Association for Computing Machinery, 2021.  (AIES '21), p. 543--554. Available: \url{https://doi.org/10.1145/3461702.3462620}.}
+
+\bibitem[Haraway 1988]{haraway1988situated}
+\abntrefinfo{Haraway}{HARAWAY}{1988}
+{HARAWAY, D. Situated knowledges: The science question in feminism and the privilege of partial perspective.
+\emph{Feminist Studies}, v.~14, n.~3, p. 575--599, 1988.}
+
+\bibitem[Kreiss \textit{et al.} 2022]{kreiss2022context}
+\abntrefinfo{Kreiss \textit{et al.}}{KREISS \textit{et al.}}{2022}
+{KREISS, E. \textit{et al.} Context matters for image descriptions for accessibility: Challenges for referenceless evaluation metrics. In:  \emph{Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing}. Association for Computational Linguistics, 2022. p. 4685--4697. Available: \url{https://aclanthology.org/2022.emnlp-main.309/}.}
+
+\bibitem[Leotta, Mori and Ribaudo 2023]{leotta2023captioning}
+\abntrefinfo{Leotta, Mori and Ribaudo}{LEOTTA; MORI; RIBAUDO}{2023}
+{LEOTTA, M.; MORI, F.; RIBAUDO, M. Evaluating the effectiveness of automatic image captioning for web accessibility.
+\emph{Universal Access in the Information Society}, v.~22, n.~4, p. 1293--1313, 2023.
+Available: \url{https://doi.org/10.1007/s10209-022-00906-7}.}
+
+\bibitem[MacLeod \textit{et al.} 2017]{macleod2017understanding}
+\abntrefinfo{MacLeod \textit{et al.}}{MACLEOD \textit{et al.}}{2017}
+{MACLEOD, H. \textit{et al.} Understanding blind people's experiences with computer-generated captions of social media images. In:  \emph{Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems}. Association for Computing Machinery, 2017. p. 5988--5999. Available: \url{https://doi.org/10.1145/3025453.3025814}.}
+
+\bibitem[McNemar 1947]{mcnemar1947note}
+\abntrefinfo{McNemar}{MCNEMAR}{1947}
+{MCNEMAR, Q. Note on the sampling error of the difference between correlated proportions or percentages.
+\emph{Psychometrika}, v.~12, n.~2, p. 153--157, 1947.
+Available: \url{https://doi.org/10.1007/BF02295996}.}
+
+\bibitem[Mohanbabu and Pavel 2024]{gubbimohanbabu2024context}
+\abntrefinfo{Mohanbabu and Pavel}{MOHANBABU; PAVEL}{2024}
+{MOHANBABU, A. G.; PAVEL, A. Context-aware image descriptions for web accessibility. In:  \emph{Proceedings of the 26th International ACM SIGACCESS Conference on Computers and Accessibility}. [S.l.]: Association for Computing Machinery, 2024. p. 1--17.}
+
+\bibitem[Mott, Tang and Cutrell 2023]{mott2023}
+\abntrefinfo{Mott, Tang and Cutrell}{MOTT; TANG; CUTRELL}{2023}
+{MOTT, M.~E.; TANG, J.~C.; CUTRELL, E. Accessibility of profile pictures: Alt text and beyond to express identity online. In:  \emph{Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems}. New York, NY, USA: Association for Computing Machinery, 2023.  (CHI '23). Available: \url{https://doi.org/10.1145/3544548.3580710}.}
+
+\bibitem[Muehlbradt and Kane 2022]{muehlbradt2022whats}
+\abntrefinfo{Muehlbradt and Kane}{MUEHLBRADT; KANE}{2022}
+{MUEHLBRADT, A.; KANE, S.~K. What's in an alt tag? exploring caption content priorities through collaborative captioning.
+\emph{ACM Transactions on Accessible Computing}, v.~15, n.~1, p. 6:1--6:32, 2022.
+Available: \url{https://doi.org/10.1145/3507659}.}
+
+\bibitem[Noble 2018]{noble2018algorithms}
+\abntrefinfo{Noble}{NOBLE}{2018}
+{NOBLE, S.~U. \emph{Algorithms of Oppression: How Search Engines Reinforce Racism}. New York, NY: New York University Press, 2018.}
+
+\bibitem[Oh, Joh and Lee 2021]{oh2021image}
+\abntrefinfo{Oh, Joh and Lee}{OH; JOH; LEE}{2021}
+{OH, U.; JOH, H.; LEE, Y. Image accessibility for screen reader users: A systematic review and a road map.
+\emph{Electronics}, v.~10, n.~8, p.~953, 2021.
+Available: \url{https://doi.org/10.3390/electronics10080953}.}
+
+\bibitem[{OpenAI} 2023]{openai2023gpt4}
+\abntrefinfo{{OpenAI}}{{OpenAI}}{2023}
+{{OpenAI}. Gpt-4 technical report.
+\emph{arXiv preprint arXiv:2303.08774}, 2023.
+Available: \url{https://arxiv.org/abs/2303.08774}.}
+
+\bibitem[Patten 2012]{patten2012liberal}
+\abntrefinfo{Patten}{PATTEN}{2012}
+{PATTEN, A. Liberal neutrality: A reinterpretation and defense.
+\emph{Journal of Political Philosophy}, v.~20, p. 249--272, 2012.}
+
+\bibitem[Penuela \textit{et al.} 2024]{gonzalezpenuela2024investigating}
+\abntrefinfo{Penuela \textit{et al.}}{PENUELA \textit{et al.}}{2024}
+{PENUELA, R.~E. G. \textit{et al.} Investigating use cases of ai-powered scene description applications for blind and low vision people. In:  \emph{Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems}. [S.l.]: Association for Computing Machinery, 2024. p. 1--21.}
+
+\bibitem[{Pexels} 2026]{pexels2026}
+\abntrefinfo{{Pexels}}{{Pexels}}{2026}
+{{Pexels}. \emph{About Pexels}. 2026. \url{https://www.pexels.com/about/}.
+Accessed: August 7, 2026.}
+
+\bibitem[{Pixabay} 2026]{pixabay2026}
+\abntrefinfo{{Pixabay}}{{Pixabay}}{2026}
+{{Pixabay}. \emph{About Us}. 2026. \url{https://pixabay.com/service/about/}.
+Accessed: August 7, 2026.}
+
+\bibitem[Reid \textit{et al.} 2024]{reid2024gemini15}
+\abntrefinfo{Reid \textit{et al.}}{REID \textit{et al.}}{2024}
+{REID, M. \textit{et al.} Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context.
+\emph{arXiv preprint arXiv:2403.05530}, 2024.
+Available: \url{https://arxiv.org/abs/2403.05530}.}
+
+\bibitem[Rohrbach \textit{et al.} 2018]{rohrbach2018object}
+\abntrefinfo{Rohrbach \textit{et al.}}{ROHRBACH \textit{et al.}}{2018}
+{ROHRBACH, A. \textit{et al.} Object hallucination in image captioning. In:  \emph{Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing}. Association for Computational Linguistics, 2018. p. 4035--4045. Available: \url{https://aclanthology.org/D18-1437/}.}
+
+\bibitem[Rossetti, Borges and Souza 2025]{rossetti2025}
+\abntrefinfo{Rossetti, Borges and Souza}{ROSSETTI; BORGES; SOUZA}{2025}
+{ROSSETTI, J.; BORGES, L.; SOUZA, P. de. Descri{\c{c}}{\~a}o autom{\'a}tica de imagens por {IA}: Uma leitura {\'e}tica e representativa. In:  \emph{Anais do XXIV Simp{\'o}sio Brasileiro sobre Fatores Humanos em Sistemas Computacionais}. Porto Alegre, RS, Brasil: SBC, 2025. p. 1608--1628. Available: \url{https://sol.sbc.org.br/index.php/ihc/article/view/37724}.}
+
+\bibitem[Stangl \textit{et al.} 2021]{stangl2021going}
+\abntrefinfo{Stangl \textit{et al.}}{STANGL \textit{et al.}}{2021}
+{STANGL, A. \textit{et al.} Going beyond one-size-fits-all image descriptions to satisfy the information wants of people who are blind or have low vision. In:  \emph{Proceedings of the 23rd International ACM SIGACCESS Conference on Computers and Accessibility}. [S.l.]: Association for Computing Machinery, 2021. p. 1--15.}
+
+\bibitem[Suchman 2007]{suchman2007human}
+\abntrefinfo{Suchman}{SUCHMAN}{2007}
+{SUCHMAN, L. \emph{Human-Machine Reconfigurations: Plans and Situated Actions}. Cambridge: Cambridge University Press, 2007.}
+
+\bibitem[Venkit, Srinath and Wilson 2023]{venkit2023automated}
+\abntrefinfo{Venkit, Srinath and Wilson}{VENKIT; SRINATH; WILSON}{2023}
+{VENKIT, P.~N.; SRINATH, M.; WILSON, S. Automated ableism: An exploration of explicit disability biases in sentiment and toxicity analysis models.
+\emph{arXiv}, abs/2307.09209, 2023.
+Available: \url{https://arxiv.org/abs/2307.09209}.}
+
+\bibitem[{W3C Web Accessibility Initiative} 2023]{w3cwai2023nontext}
+\abntrefinfo{{W3C Web Accessibility Initiative}}{{W3C Web Accessibility Initiative}}{2023}
+{{W3C Web Accessibility Initiative}. \emph{Understanding Success Criterion 1.1.1: Non-text Content (WCAG 2.2 Understanding)}. 2023. \url{https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html}.
+Accessed: 2026-03-07.}
+
+\bibitem[{W3C Web Accessibility Initiative (WAI)} 2018]{w3cwai2018_nontext}
+\abntrefinfo{{W3C Web Accessibility Initiative (WAI)}}{{W3C Web Accessibility Initiative (WAI)}}{2018}
+{{W3C Web Accessibility Initiative (WAI)}. \emph{Understanding Success Criterion 1.1.1: Non-text Content}. 2018. \url{https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html}.
+Accessed: 2026-03-19.}
+
+\bibitem[Winner 1980]{winner1980artifacts}
+\abntrefinfo{Winner}{WINNER}{1980}
+{WINNER, L. Do artifacts have politics?
+\emph{Daedalus}, The MIT Press, v.~109, n.~1, p. 121--136, 1980.
+Available: \url{https://www.jstor.org/stable/20024652}.}
+
+\bibitem[Wu \textit{et al.} 2017]{wu2017automatic}
+\abntrefinfo{Wu \textit{et al.}}{WU \textit{et al.}}{2017}
+{WU, S. \textit{et al.} Automatic alt-text: Computer-generated image descriptions for blind users on a social network service. In:  \emph{Proceedings of the 2017 ACM Conference on Computer Supported Cooperative Work and Social Computing}. Association for Computing Machinery, 2017. p. 1180--1192. Available: \url{https://doi.org/10.1145/2998181.2998364}.}
+
+\bibitem[Yin \textit{et al.} 2024]{yin2024malicious}
+\abntrefinfo{Yin \textit{et al.}}{YIN \textit{et al.}}{2024}
+{YIN, A. \textit{et al.} {``Malicious''} pictorials: How alt text matters to screen reader users' experience of image-dense media. In:  \emph{Proceedings of the 2024 ACM Designing Interactive Systems Conference}. New York, NY, USA: Association for Computing Machinery, 2024.  (DIS '24), p. 1262--1274. Available: \url{https://doi.org/10.1145/3643834.3660747}.}
+
+\bibitem[Yu \textit{et al.} 2023]{yu2023qualityagnostic}
+\abntrefinfo{Yu \textit{et al.}}{YU \textit{et al.}}{2023}
+{YU, L. \textit{et al.} Quality-agnostic image captioning to safely assist people with vision impairment. In:  \emph{Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence}. [s.n.], 2023. p. 6281--6289. Available: \url{https://doi.org/10.24963/ijcai.2023/697}.}
+
+\bibitem[Zhou \textit{et al.} 2024]{zhou2024analyzing}
+\abntrefinfo{Zhou \textit{et al.}}{ZHOU \textit{et al.}}{2024}
+{ZHOU, Y. \textit{et al.} Analyzing and mitigating object hallucination in large vision-language models. In:  \emph{The Twelfth International Conference on Learning Representations}. [s.n.], 2024. Available: \url{https://openreview.net/forum?id=oZDJKTlOUe}.}
+
+\end{thebibliography}

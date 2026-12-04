@@ -1,0 +1,140 @@
+\changetocdepth {4}
+\babel@toc {brazil}{}\relax
+\babel@toc {english}{}\relax
+\babel@toc {brazil}{}\relax
+\babel@toc {english}{}\relax
+\babel@toc {brazil}{}\relax
+\babel@toc {english}{}\relax
+\babel@toc {brazil}{}\relax
+\babel@toc {english}{}\relax
+\babel@toc {english}{}\relax
+\babel@toc {english}{}\relax
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {1}\MakeTextUppercase []{Introduction}}{10}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Research Problem}{10}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Research Gap}{11}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Central Thesis}{12}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Research Question and Subquestions}{12}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Main Research Question}{12}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Subquestions}{12}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Objectives}{13}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}General Objective}{13}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Specific Objectives}{13}{subsection.1.5.2}%
+\contentsline {section}{\numberline {1.6}Scope and Delimitations}{14}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Contributions}{15}{section.1.7}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {2}\MakeTextUppercase []{State of the Art}}{16}{chapter.2}%
+\contentsline {section}{\numberline {2.1}AI-Generated Image Descriptions in HCI and Accessibility}{16}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Bias, Representation, and Identity-Sensitive Description}{17}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Neutrality, Objectivity, and Design Values}{18}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Phenomenology and Situated Description}{19}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Synthesis of Research Gaps}{20}{section.2.5}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {3}\MakeTextUppercase []{Methodological Design}}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Systematized Literature Review and Conceptual Synthesis}{22}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Corpus Construction}{22}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Analytical Procedure}{23}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Representational Analysis of AI-Generated Descriptions}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Study Design and Corpus Construction}{26}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}AI Systems and Description Generation}{27}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Coding and Consensus Procedure}{27}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Neutrality-Oriented Prompting Study}{28}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Study Design}{28}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Dataset and Subset Construction}{29}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Model Configuration and Prompting Conditions}{30}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Annotation Rubric and Consensus Procedure}{32}{subsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.3.5}Quantitative and Qualitative Analysis}{33}{subsection.3.3.5}%
+\contentsline {subsection}{\numberline {3.3.6}Traceability and Reproducibility}{34}{subsection.3.3.6}%
+\contentsline {section}{\numberline {3.4}Participant-Based Evaluation}{35}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Evaluation Approach and Objectives}{35}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Participants and Recruitment}{36}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Experimental Materials and Description Conditions}{37}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Data Collection Instruments}{39}{subsection.3.4.4}%
+\contentsline {subsubsection}{\numberline {3.4.4.1}Participant Characterization Questionnaire}{41}{subsubsection.3.4.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.4.2}Comparative Task Protocol}{42}{subsubsection.3.4.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.4.3}Description Evaluation Form}{43}{subsubsection.3.4.4.3}%
+\contentsline {subsubsection}{\numberline {3.4.4.4}Final Semi-Structured Interview}{44}{subsubsection.3.4.4.4}%
+\contentsline {subsubsection}{\numberline {3.4.4.5}Researcher Session Record}{45}{subsubsection.3.4.4.5}%
+\contentsline {subsection}{\numberline {3.4.5}Data Collection Procedure}{46}{subsection.3.4.5}%
+\contentsline {subsection}{\numberline {3.4.6}Pilot Study}{48}{subsection.3.4.6}%
+\contentsline {subsection}{\numberline {3.4.7}Participant Data Analysis}{49}{subsection.3.4.7}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {4}\MakeTextUppercase []{Results}}{52}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Representational Risks in AI-Generated Image Descriptions}{52}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Representational Risk Beyond Factual Error}{53}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Analyzed Images and Generated Descriptions}{53}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Generic Language and Representational Specificity}{56}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}Identity Erasure and Social Meaning}{56}{subsection.4.1.4}%
+\contentsline {subsection}{\numberline {4.1.5}Gender, Race, and Cultural Stereotyping}{57}{subsection.4.1.5}%
+\contentsline {subsection}{\numberline {4.1.6}Invisibility and Partial Treatment of Disability}{58}{subsection.4.1.6}%
+\contentsline {subsection}{\numberline {4.1.7}Contextual Flattening and Selective Omission}{59}{subsection.4.1.7}%
+\contentsline {subsection}{\numberline {4.1.8}Synthesis}{60}{subsection.4.1.8}%
+\contentsline {section}{\numberline {4.2}Neutrality-Oriented Prompting Study}{60}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Prompting Study Overview}{61}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Quantitative Results}{61}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Stratified Results by Image Type}{62}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Qualitative Analysis of Prompting Trade-offs}{63}{subsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.2.5}Design Implications for Accessibility-Oriented AI}{66}{subsection.4.2.5}%
+\contentsline {subsection}{\numberline {4.2.6}Ethical and Reproducibility Considerations}{67}{subsection.4.2.6}%
+\contentsline {subsection}{\numberline {4.2.7}Limitations}{68}{subsection.4.2.7}%
+\contentsline {subsection}{\numberline {4.2.8}Synthesis}{69}{subsection.4.2.8}%
+\contentsline {section}{\numberline {4.3}Participant-Based Evaluation: Results and Analysis}{70}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Participant Characteristics}{70}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Overview of the Participant Evaluation}{70}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Perceived Usefulness}{72}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Trustworthiness and Preferred Use}{72}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Perceived Inferences, Omissions, and Insufficient Information}{73}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Illustrative Participant Explanations}{74}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Synthesis of the Participant Results}{74}{section.4.10}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {5}\MakeTextUppercase []{Integrated Discussion}}{75}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Neutrality as a Situated Design Orientation}{75}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Neutrality Beyond Objectivity}{75}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}The Sociotechnical Dimensions of Neutrality}{76}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Phenomenology, Presence, and Absence in Image Description}{77}{subsection.5.1.3}%
+\contentsline {subsection}{\numberline {5.1.4}Operationalizing Neutrality in Accessibility-Oriented AI}{79}{subsection.5.1.4}%
+\contentsline {subsection}{\numberline {5.1.5}Limits and Trade-offs of Neutral Description}{80}{subsection.5.1.5}%
+\contentsline {section}{\numberline {5.2}From Factual Correctness to Representational Adequacy}{81}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Neutrality as a Design Constraint}{82}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Neutrality as Redistribution of Descriptive Risk}{83}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Toward Situated Evaluation with Users}{84}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Neutrality from the User Perspective}{84}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Context-Dependent Usefulness and Informational Relevance}{85}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Informational Absence and Interpretive Access}{86}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Contextualization and the Boundaries of Inference}{86}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4}Human Representation and Descriptive Adequacy}{86}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {5.3.5}Trustworthiness, Preference, and User Autonomy}{86}{subsection.5.3.5}%
+\contentsline {section}{\numberline {5.4}Implications for Accessibility-Oriented Design}{86}{section.5.4}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\contentsline {chapter}{\chapternumberline {6}\MakeTextUppercase []{Conclusion}}{87}{chapter.6}%
+\vspace {\cftbeforechapterskip }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\contentsline {chapter}{\MakeTextUppercase []{Bibliography}}{90}{section*.35}%
+\renewcommand *{\cftappendixname }{APPENDIX \space }
+\setlength {\cftpartindent }{\cftlastnumwidth } \setlength {\cftpartnumwidth }{2em}
+\cftinsert {A}
+\contentsline {part}{\uppercase {Appendix}}{94}{section*.36}%
+\contentsline {section}{\numberline {.1}Complete Descriptions from the Exploratory Representational Study}{95}{appendix.Alph0.1}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {A}\MakeTextUppercase []{Participant Study Instruments}}{101}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Participant Characterization Questionnaire}{101}{appendix.A.1}%
+\contentsline {section}{\numberline {A.2}Comparative Task Protocol}{104}{appendix.A.2}%
+\contentsline {section}{\numberline {A.3}Description Evaluation Form}{107}{appendix.A.3}%
+\contentsline {section}{\numberline {A.4}Final Semi-Structured Interview Guide}{112}{appendix.A.4}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {B}\MakeTextUppercase []{Experimental Materials and Counterbalancing}}{115}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Complete Prompt Set}{115}{appendix.B.1}%
+\contentsline {subsection}{\numberline {B.1.1}Condition C1 -- Generic Baseline}{115}{subsection.B.1.1}%
+\contentsline {subsection}{\numberline {B.1.2}Condition C2 -- Objectivity-Oriented Description}{115}{subsection.B.1.2}%
+\contentsline {subsection}{\numberline {B.1.3}Condition C3 -- Accessibility-Oriented Description}{115}{subsection.B.1.3}%
+\contentsline {subsection}{\numberline {B.1.4}Stimulus S1 -- Object}{116}{subsection.B.1.4}%
+\contentsline {section}{\numberline {B.2}Generated Description Corpus}{116}{appendix.B.2}%
+\contentsline {section}{\numberline {B.3}Condition Mapping Between Internal Codes and Anonymous Labels}{124}{appendix.B.3}%
+\contentsline {section}{\numberline {B.4}Participant-Specific Counterbalancing Schedule}{125}{appendix.B.4}%
